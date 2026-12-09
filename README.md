@@ -34,3 +34,15 @@ Everything in this vault works out of the box with **zero third-party plugins**.
 ## Technical Disclaimer
 
 > Always verify the currently adopted editions of the **International Plumbing Code (IPC)**, **Uniform Plumbing Code (UPC)**, **International Fuel Gas Code (IFGC)** / **NFPA 54**, local **AHJ** amendments, and manufacturer installation manuals before rough-in, pressure testing, or commissioning.
+
+## Three.js vault graph
+
+Explore six vault notes in an interactive graph. Select notes in the scene or from the keyboard-accessible list to see their connections and open the source notes on GitHub.
+
+```sh
+cd demos/threejs-vault-graph
+npm ci
+npm run dev
+```
+
+Run `npm run build` in the same directory to generate a static build in `dist/`.

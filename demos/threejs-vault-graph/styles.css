@@ -1,0 +1,186 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  background: #101223;
+  color: #f2f1ff;
+  --panel: #1b1d34;
+  --line: #343754;
+  --muted: #c0c0d7;
+  --accent: #b8a9ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.workspace {
+  max-width: 100rem;
+  margin: auto;
+  padding: clamp(1rem, 3vw, 3rem);
+}
+
+.masthead {
+  margin-bottom: 1.5rem;
+}
+
+h1, h2, h3, p {
+  margin: 0;
+}
+
+h1 {
+  font-size: clamp(1.85rem, 4vw, 3.1rem);
+  line-height: 1.12;
+  letter-spacing: -0.045em;
+}
+
+h2 {
+  font-size: 1.1rem;
+  line-height: 1.4;
+}
+
+h3 {
+  font-size: 0.95rem;
+  margin-block: 1.5rem 0.55rem;
+}
+
+p {
+  color: var(--muted);
+  line-height: 1.55;
+}
+
+.masthead p {
+  margin-top: 0.65rem;
+}
+
+.explorer {
+  display: grid;
+  grid-template-columns: minmax(11rem, 1fr) minmax(0, 3fr) minmax(13rem, 1fr);
+  align-items: start;
+  gap: 1rem;
+}
+
+.panel {
+  min-width: 0;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 0.85rem;
+}
+
+.note-index, .note-details {
+  padding: 1rem;
+}
+
+.note-details p {
+  margin-top: 0.55rem;
+}
+
+.note-list {
+  display: grid;
+  gap: 0.38rem;
+  margin: 0.7rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+button {
+  min-height: 2.75rem;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 0.45rem;
+  background: #252845;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:hover, button[aria-pressed="true"], button[aria-current="true"] {
+  background: #3b3469;
+  border-color: var(--accent);
+}
+
+button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.note-list button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: 100%;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.note-list button::before {
+  flex: 0 0 0.55rem;
+  height: 0.55rem;
+  border-radius: 50%;
+  background: var(--note-color, var(--accent));
+  content: "";
+}
+
+.graph-toolbar, .graph-caption {
+  padding: 0.75rem 1rem;
+}
+
+.graph-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.graph-viewport {
+  height: clamp(20rem, 54vh, 43rem);
+  overflow: hidden;
+  isolation: isolate;
+  border-block: 1px solid var(--line);
+  background: #101223;
+}
+
+.graph-viewport canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.graph-caption {
+  font-size: 0.85rem;
+}
+
+#graph-status:not(:empty) {
+  margin-top: 0.4rem;
+}
+
+@media (max-width: 66rem) {
+  .explorer {
+    grid-template-columns: minmax(11rem, 1fr) minmax(0, 3fr);
+  }
+
+  .note-details {
+    grid-column: 2;
+  }
+}
+
+@media (max-width: 45rem) {
+  .explorer {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .note-index .note-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .note-details {
+    grid-column: auto;
+  }
+
+  .graph-viewport {
+    height: clamp(15rem, 47vh, 26rem);
+  }
+}
