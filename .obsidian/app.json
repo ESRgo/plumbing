@@ -1,0 +1,12 @@
+{
+  "alwaysUpdateLinks": true,
+  "attachmentFolderPath": "99_ASSETS",
+  "newFileLocation": "folder",
+  "newFileFolderPath": "01_INBOX",
+  "newLinkFormat": "shortest",
+  "showLineNumber": true,
+  "strictLineBreaks": false,
+  "useMarkdownLinks": false,
+  "readableLineLength": true,
+  "propertiesInDocument": "visible"
+}
