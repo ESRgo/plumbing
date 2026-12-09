@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <title>Plumbing Vault Graph</title>
+    <script type="module" crossorigin src="./assets/index-CI9Zi02Y.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Bx_rOaAC.css">
+  </head>
+  <body>
+    <main class="workspace">
+      <header class="masthead">
+        <div>
+          <h1>Plumbing Vault Graph</h1>
+          <p>Explore the links between the vault’s study maps.</p>
+        </div>
+      </header>
+
+      <div class="explorer">
+        <nav class="panel note-index" aria-labelledby="note-index-title">
+          <h2 id="note-index-title">Notes</h2>
+          <ul id="note-list" class="note-list"></ul>
+        </nav>
+
+        <section class="panel graph" aria-labelledby="graph-title">
+          <div class="graph-toolbar">
+            <h2 id="graph-title">3D graph</h2>
+            <button id="reset-view" type="button">Reset view</button>
+          </div>
+          <div id="graph-viewport" class="graph-viewport"></div>
+          <div class="graph-caption">
+            <p>Drag to orbit, scroll to zoom, or select a note from the list.</p>
+            <p id="graph-status" role="status"></p>
+          </div>
+        </section>
+
+        <section class="panel note-details" aria-labelledby="note-title">
+          <div aria-live="polite" aria-atomic="true">
+            <h2 id="note-title">Select a note</h2>
+            <p id="note-description"></p>
+            <a id="note-source">Read source note</a>
+          </div>
+          <h3>Linked notes</h3>
+          <ul id="related-notes" class="note-list"></ul>
+        </section>
+      </div>
+      <noscript>Enable JavaScript to explore the vault notes.</noscript>
+    </main>
+  </body>
+</html>
